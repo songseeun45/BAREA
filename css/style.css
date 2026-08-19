@@ -403,6 +403,8 @@ h1 {
 #section2 {
     width: 1320px;
     margin: 100px auto;
+    padding-bottom: 120px;
+    
 }
 
 #section2 h1 {
@@ -411,6 +413,7 @@ h1 {
     text-align: center;
     color: #7BC1AC;
     padding: 50px;
+    
 
 }
 
